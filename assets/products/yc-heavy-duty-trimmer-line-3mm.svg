@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 64 600 450" role="img" aria-label="Orange square trimmer line">
+  <defs>
+    <radialGradient id="coil" cx=".45" cy=".4" r=".6">
+      <stop offset="0" stop-color="#ffb36b"/><stop offset=".6" stop-color="#f47a1f"/><stop offset="1" stop-color="#c65508"/>
+    </radialGradient>
+    <radialGradient id="hub" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#4b5258"/><stop offset="1" stop-color="#1c2024"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#fff"/>
+  <ellipse cx="400" cy="512" rx="240" ry="26" fill="url(#shadow)"/>
+  <!-- coil: outer donut -->
+  <circle cx="400" cy="290" r="200" fill="url(#coil)"/>
+  <!-- winding texture -->
+  <g fill="none" stroke="#b84d06" stroke-opacity=".45" stroke-width="2">
+    <circle cx="400" cy="290" r="188"/><circle cx="400" cy="290" r="176"/><circle cx="400" cy="290" r="164"/>
+    <circle cx="400" cy="290" r="152"/><circle cx="400" cy="290" r="140"/><circle cx="400" cy="290" r="128"/>
+    <circle cx="400" cy="290" r="116"/><circle cx="400" cy="290" r="104"/>
+  </g>
+  <g fill="none" stroke="#ffd2a6" stroke-opacity=".55" stroke-width="2">
+    <path d="M260 160 A 190 190 0 0 1 400 100"/><path d="M276 176 A 166 166 0 0 1 400 124"/><path d="M292 192 A 142 142 0 0 1 400 148"/>
+  </g>
+  <!-- hub -->
+  <circle cx="400" cy="290" r="92" fill="url(#hub)"/>
+  <circle cx="400" cy="290" r="36" fill="#fff"/>
+  <circle cx="400" cy="290" r="36" fill="none" stroke="#0f1215" stroke-width="4"/>
+  <!-- loose square-profile end -->
+  <path d="M560 410 C 600 440, 640 452, 690 448" fill="none" stroke="#e8681a" stroke-width="12" stroke-linecap="butt"/>
+  <path d="M560 410 C 600 440, 640 452, 690 448" fill="none" stroke="#ffb06a" stroke-width="3" stroke-dasharray="1 0" transform="translate(0,-3)"/>
+  <rect x="684" y="441" width="14" height="14" fill="#c65508" transform="rotate(-6 691 448)"/>
+</svg>

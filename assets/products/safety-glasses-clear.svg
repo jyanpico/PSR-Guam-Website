@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 110 660 495" role="img" aria-label="Safety glasses">
+  <defs>
+    <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9dbe8" stop-opacity=".85"/>
+      <stop offset=".55" stop-color="#e6eff5" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#d4e2ec" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b4249"/><stop offset="1" stop-color="#15191d"/>
+    </linearGradient>
+    <linearGradient id="arm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a3036"/><stop offset="1" stop-color="#4a525a"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#fff"/>
+  <ellipse cx="400" cy="470" rx="300" ry="34" fill="url(#shadow)"/>
+  <!-- temples, receding behind the lens -->
+  <path d="M138 238 C 210 214, 300 196, 352 190 L 356 204 C 300 212, 214 232, 146 258 Z" fill="url(#arm)"/>
+  <path d="M662 238 C 590 214, 500 196, 448 190 L 444 204 C 500 212, 586 232, 654 258 Z" fill="url(#arm)"/>
+  <!-- one-piece wraparound lens -->
+  <path d="M120 236 C 220 214, 580 214, 680 236 C 692 290, 676 352, 632 386 C 590 414, 520 418, 472 398
+           C 446 386, 432 356, 418 338 C 410 328, 390 328, 382 338 C 368 356, 354 386, 328 398
+           C 280 418, 210 414, 168 386 C 124 352, 108 290, 120 236 Z"
+        fill="url(#lens)" stroke="#9fb3c2" stroke-width="2"/>
+  <!-- reflections -->
+  <path d="M170 262 C 220 250, 270 248, 300 252 C 250 270, 210 300, 186 340 C 168 320, 162 290, 170 262 Z" fill="#fff" opacity=".55"/>
+  <path d="M520 254 C 560 250, 600 252, 630 262 C 600 268, 566 284, 546 304 C 538 286, 530 268, 520 254 Z" fill="#fff" opacity=".45"/>
+  <!-- brow bar -->
+  <path d="M112 232 C 220 204, 580 204, 688 232 L 690 252 C 640 238, 520 228, 400 228 C 280 228, 160 238, 110 252 Z" fill="url(#frame)"/>
+  <!-- nose pads -->
+  <path d="M384 334 C 376 344, 370 362, 372 376 L 386 372 C 386 360, 390 346, 396 338 Z" fill="#8d979f"/>
+  <path d="M416 334 C 424 344, 430 362, 428 376 L 414 372 C 414 360, 410 346, 404 338 Z" fill="#8d979f"/>
+  <!-- hinge caps -->
+  <rect x="104" y="232" width="22" height="34" rx="6" fill="#1b2025"/>
+  <rect x="674" y="232" width="22" height="34" rx="6" fill="#1b2025"/>
+</svg>

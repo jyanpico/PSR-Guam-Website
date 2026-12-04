@@ -133,6 +133,17 @@
   },
   {
     "type": "subcategory",
+    "name": "Protective Clothing",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Disposable coveralls and protective suits for dust, splash, and contamination control.",
+    "image": "3m-4515-protective-coverall.jpg",
+    "keywords": [],
+    "url": "/products/safety-protective-clothing.html"
+  },
+  {
+    "type": "subcategory",
     "name": "Custom & Made-to-Order Radiators",
     "brand": "",
     "category": "radiators",
@@ -229,6 +240,17 @@
     "image": "general mater.jpg",
     "keywords": [],
     "url": "/products/site-equipment-job-site-consumables.html"
+  },
+  {
+    "type": "subcategory",
+    "name": "Solar Lighting",
+    "brand": "",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "Solar-powered flood and street lights for yards, parking areas, and job sites.",
+    "image": "solar-street-light.jpg",
+    "keywords": [],
+    "url": "/products/site-equipment-solar-lighting.html"
   },
   {
     "type": "subcategory",
@@ -496,6 +518,17 @@
   },
   {
     "type": "subcategory",
+    "name": "Spill Response & Absorbents",
+    "brand": "",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Booms, pads, granular absorbents, and containment pallets for oil and fluid spills.",
+    "image": "petroleum-absorbent-pads.jpg",
+    "keywords": [],
+    "url": "/products/lubricants-coolants-spill-response-and-absorbents.html"
+  },
+  {
+    "type": "subcategory",
     "name": "Paper Products",
     "brand": "",
     "category": "office-supplies",
@@ -561,49 +594,26 @@
     "url": "/products/office-supplies-air-care-and-odor-control.html"
   },
   {
-    "type": "product",
-    "name": "Sample Product (replace this row)",
+    "type": "subcategory",
+    "name": "Breakroom & Food Service",
     "brand": "",
-    "category": "machinery",
-    "categoryName": "Heavy Machinery & Spare Parts",
-    "description": "Placeholder listing showing how a real product will look - delete this row once you add your own products.",
-    "image": "",
-    "keywords": [
-      "sample",
-      "placeholder",
-      "example"
-    ],
-    "url": "/products/items/machinery-sample-product-replace-this-row.html"
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Cups, lids, plates, utensils, and take-out containers for breakrooms and food service.",
+    "image": "lunch-box-2-compartment-650ml.jpg",
+    "keywords": [],
+    "url": "/products/office-supplies-breakroom-and-food-service.html"
   },
   {
-    "type": "product",
-    "name": "Sample Product (replace this row)",
+    "type": "subcategory",
+    "name": "Phone & Tech Accessories",
     "brand": "",
-    "category": "medical",
-    "categoryName": "Medical Supplies & Parts",
-    "description": "Placeholder listing showing how a real product will look - delete this row once you add your own products.",
-    "image": "",
-    "keywords": [
-      "sample",
-      "placeholder",
-      "example"
-    ],
-    "url": "/products/items/medical-sample-product-replace-this-row.html"
-  },
-  {
-    "type": "product",
-    "name": "Sample Product (replace this row)",
-    "brand": "",
-    "category": "hotel-supplies",
-    "categoryName": "Hotel Supplies",
-    "description": "Placeholder listing showing how a real product will look - delete this row once you add your own products.",
-    "image": "",
-    "keywords": [
-      "sample",
-      "placeholder",
-      "example"
-    ],
-    "url": "/products/items/hotel-supplies-sample-product-replace-this-row.html"
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Charging cables, adapters, headphones, and phone mounts for retail and office use.",
+    "image": "topopso-wireless-earbuds-tws07.jpg",
+    "keywords": [],
+    "url": "/products/office-supplies-phone-and-tech-accessories.html"
   },
   {
     "type": "product",
@@ -823,7 +833,7 @@
     "category": "office-supplies",
     "categoryName": "Office Supplies",
     "description": "Pink lotion hand soap for washroom and break room dispensers.",
-    "image": "johnsens-dot3-brake-fluid-closeup.jpg",
+    "image": "ultra-clean-my-pleasure-pink-lotion-hand-soap.jpg",
     "keywords": [
       "hand soap",
       "lotion soap",
@@ -1157,5 +1167,2070 @@
       "job site lighting"
     ],
     "url": "/products/items/site-equipment-solar-powered-led-flood-light.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil DTE 24 Hydraulic Oil, ISO 32 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Anti-wear hydraulic oil for industrial and mobile hydraulic systems.",
+    "image": "mobil-dte-24-hydraulic-oil-drum.jpg",
+    "keywords": [
+      "mobil dte 24",
+      "hydraulic oil",
+      "iso 32",
+      "aw32",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-dte-24-hydraulic-oil-iso-32-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil DTE 25 Hydraulic Oil, ISO 46 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Anti-wear hydraulic oil for industrial and mobile hydraulic systems.",
+    "image": "mobil-dte-25-hydraulic-oil-drum.jpg",
+    "keywords": [
+      "mobil dte 25",
+      "hydraulic oil",
+      "iso 46",
+      "aw46",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-dte-25-hydraulic-oil-iso-46-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Nuto H 46 Hydraulic Oil, ISO 46 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Anti-wear hydraulic oil for general industrial hydraulic systems.",
+    "image": "mobil-nuto-h-46-hydraulic-oil-drum.jpg",
+    "keywords": [
+      "mobil nuto",
+      "nuto h 46",
+      "hydraulic oil",
+      "iso 46",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-nuto-h-46-hydraulic-oil-iso-46-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Nuto H 68 Hydraulic Oil, ISO 68 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Anti-wear hydraulic oil for general industrial hydraulic systems.",
+    "image": "mobil-nuto-h-68-hydraulic-oil-drum.jpg",
+    "keywords": [
+      "mobil nuto",
+      "nuto h 68",
+      "hydraulic oil",
+      "iso 68",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-nuto-h-68-hydraulic-oil-iso-68-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil DTE 25 Ultra Hydraulic Oil (20 L Pail)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Next-generation anti-wear hydraulic oil with extended oil life for high-pressure systems.",
+    "image": "mobil-dte-25-ultra-hydraulic-oil-pail.jpg",
+    "keywords": [
+      "mobil dte 25 ultra",
+      "hydraulic oil",
+      "iso 46",
+      "pail"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-dte-25-ultra-hydraulic-oil-20-l-pail.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Gear Oil 80W-90 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Gear oil for manual transmissions, differentials, and heavy-duty gear drives.",
+    "image": "mobil-gear-oil-80w-90-drum.jpg",
+    "keywords": [
+      "mobil gear oil",
+      "80w90",
+      "gear lube",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-gear-oil-80w-90-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Gear Oil 85W-140 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Heavy-grade gear oil for high-load differentials and industrial gear drives.",
+    "image": "mobil-gear-oil-85w-140-drum.jpg",
+    "keywords": [
+      "mobil gear oil",
+      "85w140",
+      "gear lube",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-gear-oil-85w-140-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "GreaseCo Heavy Duty Moly Grease Tubes",
+    "brand": "GreaseCo",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Lithium complex grease with molybdenum, recommended for open gears and heavy shock loads.",
+    "image": "greaseco-heavy-duty-moly-grease-tubes.jpg",
+    "keywords": [
+      "greaseco",
+      "moly grease",
+      "lithium complex",
+      "grease cartridge",
+      "open gear"
+    ],
+    "url": "/products/items/lubricants-coolants-greaseco-heavy-duty-moly-grease-tubes.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Multipurpose ATF",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Automatic transmission fluid for a wide range of passenger car and light truck transmissions.",
+    "image": "mobil-multipurpose-atf.jpg",
+    "keywords": [
+      "mobil atf",
+      "multipurpose atf",
+      "transmission fluid"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-multipurpose-atf.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil ATF 220",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "High-performance automatic transmission fluid that promotes long transmission life.",
+    "image": "mobil-atf-220.jpg",
+    "keywords": [
+      "mobil atf 220",
+      "transmission fluid",
+      "atf"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-atf-220.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Outboard Plus 2-Stroke Oil",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Premium 2-stroke engine oil for outboard motors and marine engines.",
+    "image": "mobil-outboard-plus.jpg",
+    "keywords": [
+      "mobil outboard plus",
+      "2 stroke oil",
+      "marine oil",
+      "outboard"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-outboard-plus-2-stroke-oil.html"
+  },
+  {
+    "type": "product",
+    "name": "Oil Absorbent Boom, 5 in x 10 ft",
+    "brand": "",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Absorbent boom for containing and soaking up oil and fuel spills.",
+    "image": "oil-absorbent-boom-5x10.jpg",
+    "keywords": [
+      "oil boom",
+      "spill boom",
+      "absorbent sock",
+      "spill containment"
+    ],
+    "url": "/products/items/lubricants-coolants-oil-absorbent-boom-5-in-x-10-ft.html"
+  },
+  {
+    "type": "product",
+    "name": "Petroleum Absorbent Pads",
+    "brand": "",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Oil-only absorbent pads for oil, fuel, and lubricant spills and drips.",
+    "image": "petroleum-absorbent-pads.jpg",
+    "keywords": [
+      "absorbent pads",
+      "oil pads",
+      "spill pads",
+      "petroleum absorbent"
+    ],
+    "url": "/products/items/lubricants-coolants-petroleum-absorbent-pads.html"
+  },
+  {
+    "type": "product",
+    "name": "Oil-Dri Quick-Sorb Absorbent (20 lb Pail)",
+    "brand": "Oil-Dri",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Granular absorbent for oil, grease, and fluid spills on shop and warehouse floors.",
+    "image": "quick-sorb-oil-dri-absorbent.jpg",
+    "keywords": [
+      "quick-sorb",
+      "oil-dri",
+      "oil dry",
+      "spill absorbent",
+      "granular absorbent"
+    ],
+    "url": "/products/items/lubricants-coolants-oil-dri-quick-sorb-absorbent-20-lb-pail.html"
+  },
+  {
+    "type": "product",
+    "name": "Spill Containment Pallet, 4-Drum",
+    "brand": "",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Spill pallet that holds four drums and captures leaks and drips.",
+    "image": "spill-containment-pallet-4-drum.jpg",
+    "keywords": [
+      "spill pallet",
+      "drum containment",
+      "spill containment",
+      "4 drum"
+    ],
+    "url": "/products/items/lubricants-coolants-spill-containment-pallet-4-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard FS20121 Fuel/Water Separator",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Fuel/water separator filter for diesel engines and equipment.",
+    "image": "fleetguard-fs20121-fuel-water-separator.jpg",
+    "keywords": [
+      "fleetguard",
+      "fs20121",
+      "fuel water separator",
+      "diesel filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-fs20121-fuel-water-separator.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard FS1000 Fuel/Water Separator",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Fuel/water separator filter for diesel engines and equipment.",
+    "image": "fleetguard-fs1000-fuel-water-separator.jpg",
+    "keywords": [
+      "fleetguard",
+      "fs1000",
+      "fuel water separator",
+      "diesel filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-fs1000-fuel-water-separator.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard FS1098 Fuel/Water Separator",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Fuel/water separator filter for diesel engines and equipment.",
+    "image": "fleetguard-fs1098-fuel-water-separator.jpg",
+    "keywords": [
+      "fleetguard",
+      "fs1098",
+      "fuel water separator",
+      "diesel filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-fs1098-fuel-water-separator.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard FS19732 Fuel/Water Separator",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Fuel/water separator filter for diesel engines and equipment.",
+    "image": "fleetguard-fs19732-fuel-water-separator.jpg",
+    "keywords": [
+      "fleetguard",
+      "fs19732",
+      "fuel water separator",
+      "diesel filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-fs19732-fuel-water-separator.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard LF9009 Lube Filter",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Spin-on lube oil filter for heavy-duty diesel engines.",
+    "image": "fleetguard-lf9009-lube-filter.jpg",
+    "keywords": [
+      "fleetguard",
+      "lf9009",
+      "oil filter",
+      "lube filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-lf9009-lube-filter.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard LF14000NN Lube Filter",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Spin-on lube oil filter for heavy-duty diesel engines.",
+    "image": "fleetguard-lf14000nn-lube-filter.jpg",
+    "keywords": [
+      "fleetguard",
+      "lf14000nn",
+      "oil filter",
+      "lube filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-lf14000nn-lube-filter.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard LF3970 Lube Filter",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Spin-on lube oil filter for diesel engines.",
+    "image": "fleetguard-lf3970-lube-filter.jpg",
+    "keywords": [
+      "fleetguard",
+      "lf3970",
+      "oil filter",
+      "lube filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-lf3970-lube-filter.html"
+  },
+  {
+    "type": "product",
+    "name": "Fleetguard FF5421 Fuel Filter",
+    "brand": "Fleetguard",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Spin-on fuel filter for diesel engines and equipment.",
+    "image": "fleetguard-ff5421-fuel-filter.jpg",
+    "keywords": [
+      "fleetguard",
+      "ff5421",
+      "fuel filter",
+      "diesel filter"
+    ],
+    "url": "/products/items/machinery-fleetguard-ff5421-fuel-filter.html"
+  },
+  {
+    "type": "product",
+    "name": "AAF Amer-Kleen Bag Air Filter (125-040-002)",
+    "brand": "AAF",
+    "category": "machinery",
+    "categoryName": "Heavy Machinery & Spare Parts",
+    "description": "Bag-style air filter for HVAC and industrial air handling systems.",
+    "image": "aaf-amer-kleen-bag-air-filter.jpg",
+    "keywords": [
+      "aaf",
+      "amer-kleen",
+      "bag filter",
+      "air filter",
+      "125-040-002"
+    ],
+    "url": "/products/items/machinery-aaf-amer-kleen-bag-air-filter-125-040-002.html"
+  },
+  {
+    "type": "product",
+    "name": "Guardian Full-Body Safety Harness",
+    "brand": "Guardian",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Full-body fall protection harness for work at height.",
+    "image": "guardian-full-body-safety-harness.jpg",
+    "keywords": [
+      "guardian",
+      "safety harness",
+      "fall protection",
+      "full body harness"
+    ],
+    "url": "/products/items/safety-guardian-full-body-safety-harness.html"
+  },
+  {
+    "type": "product",
+    "name": "Guardian Fall Protection Lanyard (4-6 ft)",
+    "brand": "Guardian",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Fall protection lanyard with locking snap hooks for use with a full-body harness.",
+    "image": "guardian-fall-protection-lanyard.jpg",
+    "keywords": [
+      "guardian",
+      "lanyard",
+      "fall protection",
+      "snap hook"
+    ],
+    "url": "/products/items/safety-guardian-fall-protection-lanyard-4-6-ft.html"
+  },
+  {
+    "type": "product",
+    "name": "3M 1100 Foam Earplugs",
+    "brand": "3M",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Disposable foam earplugs for hearing protection in noisy work areas.",
+    "image": "3m-1100-foam-earplugs.jpg",
+    "keywords": [
+      "3m 1100",
+      "earplugs",
+      "ear plugs",
+      "hearing protection"
+    ],
+    "url": "/products/items/safety-3m-1100-foam-earplugs.html"
+  },
+  {
+    "type": "product",
+    "name": "Hi-Vis Safety Vest, Orange, 4 Pockets (Model 840)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Reflective high-visibility vest with zipper front and four pockets.",
+    "image": "safety-vest-orange-4-pocket-840.jpg",
+    "keywords": [
+      "safety vest",
+      "hi-vis vest",
+      "orange vest",
+      "reflective vest",
+      "840"
+    ],
+    "url": "/products/items/safety-hi-vis-safety-vest-orange-4-pockets-model-840.html"
+  },
+  {
+    "type": "product",
+    "name": "Hi-Vis Mesh Safety Vest, Orange (Model 803)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Breathable mesh high-visibility vest with reflective striping.",
+    "image": "safety-vest-mesh-orange-803.jpg",
+    "keywords": [
+      "safety vest",
+      "mesh vest",
+      "hi-vis",
+      "orange vest",
+      "803"
+    ],
+    "url": "/products/items/safety-hi-vis-mesh-safety-vest-orange-model-803.html"
+  },
+  {
+    "type": "product",
+    "name": "Hi-Vis Mesh Safety Vest, Yellow (Model 803)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Breathable mesh high-visibility vest with reflective striping.",
+    "image": "safety-vest-mesh-yellow-803.jpg",
+    "keywords": [
+      "safety vest",
+      "mesh vest",
+      "hi-vis",
+      "yellow vest",
+      "803"
+    ],
+    "url": "/products/items/safety-hi-vis-mesh-safety-vest-yellow-model-803.html"
+  },
+  {
+    "type": "product",
+    "name": "3M 4515 Protective Coverall, Type 5/6",
+    "brand": "3M",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Disposable protective coverall for dust and light liquid splash protection.",
+    "image": "3m-4515-protective-coverall.jpg",
+    "keywords": [
+      "3m 4515",
+      "coverall",
+      "protective suit",
+      "disposable coverall",
+      "type 5/6"
+    ],
+    "url": "/products/items/safety-3m-4515-protective-coverall-type-5-6.html"
+  },
+  {
+    "type": "product",
+    "name": "SUK-05 Disposable Coverall",
+    "brand": "SUK",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Disposable coverall for general dust and contamination protection.",
+    "image": "suk-05-disposable-coverall.jpg",
+    "keywords": [
+      "suk",
+      "coverall",
+      "disposable coverall",
+      "protective suit"
+    ],
+    "url": "/products/items/safety-suk-05-disposable-coverall.html"
+  },
+  {
+    "type": "product",
+    "name": "Black Nitrile Disposable Gloves (10 Boxes/Case)",
+    "brand": "FILTA",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Black disposable nitrile gloves for shop, automotive, and general handling work.",
+    "image": "filta-black-nitrile-gloves.jpg",
+    "keywords": [
+      "nitrile gloves",
+      "black nitrile",
+      "disposable gloves",
+      "filta"
+    ],
+    "url": "/products/items/safety-black-nitrile-disposable-gloves-10-boxes-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Chemical-Resistant Gloves, 11 mil",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Heavy 11 mil gloves for handling chemicals, cleaners, and solvents.",
+    "image": "chemical-resistant-gloves-11-mil.jpg",
+    "keywords": [
+      "chemical gloves",
+      "chemical resistant",
+      "11 mil",
+      "rubber gloves"
+    ],
+    "url": "/products/items/safety-chemical-resistant-gloves-11-mil.html"
+  },
+  {
+    "type": "product",
+    "name": "A5 Cut-Resistant Gray Mason Gloves",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Coated cut-resistant work gloves for handling sharp materials.",
+    "image": "a5-gray-mason-gloves.jpg",
+    "keywords": [
+      "cut resistant gloves",
+      "a5 gloves",
+      "mason gloves",
+      "gray gloves"
+    ],
+    "url": "/products/items/safety-a5-cut-resistant-gray-mason-gloves.html"
+  },
+  {
+    "type": "product",
+    "name": "Blue Nitrile Palm Mason Gloves, 32G (960 Pairs/Bale)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Knit work gloves with a nitrile-coated palm for grip on masonry and general work.",
+    "image": "blue-nitrile-palm-mason-gloves-32g.jpg",
+    "keywords": [
+      "mason gloves",
+      "nitrile palm gloves",
+      "blue gloves",
+      "work gloves"
+    ],
+    "url": "/products/items/safety-blue-nitrile-palm-mason-gloves-32g-960-pairs-bale.html"
+  },
+  {
+    "type": "product",
+    "name": "Blue Nitrile Palm Mason Gloves, 42G (960 Pairs/Bale)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Knit work gloves with a nitrile-coated palm for grip on masonry and general work.",
+    "image": "blue-nitrile-palm-mason-gloves-42g.jpg",
+    "keywords": [
+      "mason gloves",
+      "nitrile palm gloves",
+      "blue gloves",
+      "work gloves"
+    ],
+    "url": "/products/items/safety-blue-nitrile-palm-mason-gloves-42g-960-pairs-bale.html"
+  },
+  {
+    "type": "product",
+    "name": "Rubber Palm Work Gloves, Red (600 Pairs/Bale)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Cotton knit gloves with a rubber-coated palm for grip in general labor.",
+    "image": "rubber-palm-gloves-red.jpg",
+    "keywords": [
+      "rubber palm gloves",
+      "red gloves",
+      "work gloves",
+      "grip gloves"
+    ],
+    "url": "/products/items/safety-rubber-palm-work-gloves-red-600-pairs-bale.html"
+  },
+  {
+    "type": "product",
+    "name": "Rubber Palm Work Gloves, Orange (600 Pairs/Bale)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Cotton knit gloves with a rubber-coated palm for grip in general labor.",
+    "image": "rubber-palm-gloves-orange.jpg",
+    "keywords": [
+      "rubber palm gloves",
+      "orange gloves",
+      "work gloves",
+      "grip gloves"
+    ],
+    "url": "/products/items/safety-rubber-palm-work-gloves-orange-600-pairs-bale.html"
+  },
+  {
+    "type": "product",
+    "name": "Full White Thick Cotton Gloves (800 Pairs/Bale)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Thick white cotton knit gloves for light handling and general work.",
+    "image": "white-cotton-gloves.jpg",
+    "keywords": [
+      "cotton gloves",
+      "white gloves",
+      "knit gloves",
+      "work gloves"
+    ],
+    "url": "/products/items/safety-full-white-thick-cotton-gloves-800-pairs-bale.html"
+  },
+  {
+    "type": "product",
+    "name": "Bio Tuff Multi-Purpose Degreaser Cleaner (5 gal Pail)",
+    "brand": "Bio Tuff",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Heavy-duty multi-purpose degreaser for shops, equipment, and floors.",
+    "image": "bio-tuff-degreaser-cleaner-5gal.jpg",
+    "keywords": [
+      "bio tuff",
+      "degreaser",
+      "cleaner",
+      "multi purpose degreaser"
+    ],
+    "url": "/products/items/janitorial-bio-tuff-multi-purpose-degreaser-cleaner-5-gal-pail.html"
+  },
+  {
+    "type": "product",
+    "name": "Janitorial Cart, Black 3-Shelf with Yellow Vinyl Bag",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Three-shelf janitorial cart with a yellow vinyl trash bag for cleaning crews.",
+    "image": "janitorial-cart-3-shelf.jpg",
+    "keywords": [
+      "janitorial cart",
+      "cleaning cart",
+      "housekeeping cart"
+    ],
+    "url": "/products/items/janitorial-janitorial-cart-black-3-shelf-with-yellow-vinyl-bag.html"
+  },
+  {
+    "type": "product",
+    "name": "Mop Bucket with Wringer (32 qt)",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Rolling 32-quart mop bucket with side-press wringer.",
+    "image": "mop-bucket-with-wringer-32qt.jpg",
+    "keywords": [
+      "mop bucket",
+      "wringer",
+      "mop wringer",
+      "janitorial bucket"
+    ],
+    "url": "/products/items/janitorial-mop-bucket-with-wringer-32-qt.html"
+  },
+  {
+    "type": "product",
+    "name": "Microfiber Cleaning Cloths (24 Pack)",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Reusable microfiber cloths for dusting, wiping, and polishing.",
+    "image": "microfiber-cleaning-cloths.jpg",
+    "keywords": [
+      "microfiber cloth",
+      "cleaning cloth",
+      "rags",
+      "wiping cloth"
+    ],
+    "url": "/products/items/janitorial-microfiber-cleaning-cloths-24-pack.html"
+  },
+  {
+    "type": "product",
+    "name": "Hand Soap Dispenser, Press Type",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Wall-mounted manual press soap dispenser for restrooms and break rooms.",
+    "image": "hand-soap-dispenser-press-type.jpg",
+    "keywords": [
+      "soap dispenser",
+      "hand soap dispenser",
+      "wall dispenser"
+    ],
+    "url": "/products/items/janitorial-hand-soap-dispenser-press-type.html"
+  },
+  {
+    "type": "product",
+    "name": "Jumbo Roll Toilet Tissue (12 Rolls/Case)",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Jumbo roll toilet tissue for high-traffic restroom dispensers.",
+    "image": "jumbo-toilet-tissue.jpg",
+    "keywords": [
+      "jumbo toilet tissue",
+      "jumbo roll",
+      "toilet paper",
+      "jrt"
+    ],
+    "url": "/products/items/janitorial-jumbo-roll-toilet-tissue-12-rolls-case.html"
+  },
+  {
+    "type": "product",
+    "name": "White Paper Towel, Jumbo Roll (6 Rolls/Case)",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "White hardwound paper towel rolls for roll towel dispensers.",
+    "image": "white-paper-towel-jumbo-roll.jpg",
+    "keywords": [
+      "paper towel roll",
+      "jumbo roll towel",
+      "hardwound towel"
+    ],
+    "url": "/products/items/janitorial-white-paper-towel-jumbo-roll-6-rolls-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Biodegradable Trash Liners, 36 x 60, Black",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Large biodegradable black trash liners for 55-60 gallon containers.",
+    "image": "biodegradable-trash-liners-36x60.jpg",
+    "keywords": [
+      "trash liners",
+      "trash bags",
+      "36x60",
+      "biodegradable",
+      "can liners"
+    ],
+    "url": "/products/items/janitorial-biodegradable-trash-liners-36-x-60-black.html"
+  },
+  {
+    "type": "product",
+    "name": "Squeegee",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Squeegee with scrubber sponge for windows, glass, and smooth surfaces.",
+    "image": "window-squeegee.jpg",
+    "keywords": [
+      "squeegee",
+      "window squeegee",
+      "glass cleaning"
+    ],
+    "url": "/products/items/janitorial-squeegee.html"
+  },
+  {
+    "type": "product",
+    "name": "75% Alcohol Wipes (10 Wipes/Pack)",
+    "brand": "YC",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Pocket packs of 75% alcohol wipes for hands and high-touch surfaces.",
+    "image": "yc-75-alcohol-wipes.jpg",
+    "keywords": [
+      "alcohol wipes",
+      "sanitizing wipes",
+      "wet wipes",
+      "75% alcohol"
+    ],
+    "url": "/products/items/office-supplies-75-alcohol-wipes-10-wipes-pack.html"
+  },
+  {
+    "type": "product",
+    "name": "YC Reusable Shopping Bags",
+    "brand": "YC",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Reusable non-woven shopping bags for retail and events.",
+    "image": "yc-reusable-bags.jpg",
+    "keywords": [
+      "reusable bags",
+      "shopping bags",
+      "tote bags"
+    ],
+    "url": "/products/items/office-supplies-yc-reusable-shopping-bags.html"
+  },
+  {
+    "type": "product",
+    "name": "Thermal Cash Register Paper, 2-1/4 in (120 Rolls)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Thermal paper rolls for cash registers, card terminals, and receipt printers.",
+    "image": "thermal-register-paper-2-1-4.jpg",
+    "keywords": [
+      "thermal paper",
+      "register paper",
+      "receipt paper",
+      "pos roll",
+      "2 1/4"
+    ],
+    "url": "/products/items/office-supplies-thermal-cash-register-paper-2-1-4-in-120-rolls.html"
+  },
+  {
+    "type": "product",
+    "name": "ATG Thermal Paper Roll, 3-1/4 x 1-7/8 in (90 Rolls/Case)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Thermal paper rolls for ATG tank gauge and fuel system printers.",
+    "image": "atg-thermal-roll-3-1-4.jpg",
+    "keywords": [
+      "atg paper",
+      "thermal roll",
+      "tank gauge paper",
+      "3 1/4"
+    ],
+    "url": "/products/items/office-supplies-atg-thermal-paper-roll-3-1-4-x-1-7-8-in-90-rolls-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Thermal Cash Register Paper, 3-1/8 in (40 Rolls/Case)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Wide thermal paper rolls for POS receipt printers.",
+    "image": "thermal-register-paper-3-1-8.jpg",
+    "keywords": [
+      "thermal paper",
+      "register paper",
+      "receipt paper",
+      "pos roll",
+      "3 1/8"
+    ],
+    "url": "/products/items/office-supplies-thermal-cash-register-paper-3-1-8-in-40-rolls-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Paper Cups, 8 oz (1,000 ct)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "White paper hot cups for coffee, tea, and breakroom drinks.",
+    "image": "paper-cups-8oz.jpg",
+    "keywords": [
+      "paper cups",
+      "coffee cups",
+      "hot cups",
+      "8 oz"
+    ],
+    "url": "/products/items/office-supplies-paper-cups-8-oz-1-000-ct.html"
+  },
+  {
+    "type": "product",
+    "name": "Paper Cups, 16 oz (1,000 ct)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "White paper cups for hot and cold drinks.",
+    "image": "paper-cups-16oz.jpg",
+    "keywords": [
+      "paper cups",
+      "coffee cups",
+      "drink cups",
+      "16 oz"
+    ],
+    "url": "/products/items/office-supplies-paper-cups-16-oz-1-000-ct.html"
+  },
+  {
+    "type": "product",
+    "name": "Coffee Cup Lids (1,000 pcs)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Black sip-through lids for paper hot cups.",
+    "image": "coffee-cup-lids.jpg",
+    "keywords": [
+      "coffee lids",
+      "cup lids",
+      "hot cup lids"
+    ],
+    "url": "/products/items/office-supplies-coffee-cup-lids-1-000-pcs.html"
+  },
+  {
+    "type": "product",
+    "name": "Coffee Cup Sleeves (1,000 pcs)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Kraft paper sleeves that insulate hands from hot drinks.",
+    "image": "coffee-cup-sleeves.jpg",
+    "keywords": [
+      "cup sleeves",
+      "coffee sleeves",
+      "kraft sleeves"
+    ],
+    "url": "/products/items/office-supplies-coffee-cup-sleeves-1-000-pcs.html"
+  },
+  {
+    "type": "product",
+    "name": "Paper Plates, 9 in (500/Case)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "White 9-inch paper plates for breakrooms, events, and food service.",
+    "image": "paper-plates-9in.jpg",
+    "keywords": [
+      "paper plates",
+      "9 inch plates",
+      "disposable plates"
+    ],
+    "url": "/products/items/office-supplies-paper-plates-9-in-500-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Foam Plates, 9 in (500/Case)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Sturdy white 9-inch foam plates for hot and cold food.",
+    "image": "foam-plates-9in.jpg",
+    "keywords": [
+      "foam plates",
+      "9 inch plates",
+      "disposable plates"
+    ],
+    "url": "/products/items/office-supplies-foam-plates-9-in-500-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Heavy Duty Plastic Forks (1,000 ct)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Heavy-duty disposable plastic forks for breakrooms and take-out.",
+    "image": "heavy-duty-plastic-forks.jpg",
+    "keywords": [
+      "plastic forks",
+      "disposable cutlery",
+      "utensils"
+    ],
+    "url": "/products/items/office-supplies-heavy-duty-plastic-forks-1-000-ct.html"
+  },
+  {
+    "type": "product",
+    "name": "Soup Cups with Lids (500 Sets)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Kraft paper soup cups with matching lids for hot food take-out.",
+    "image": "soup-cups-with-lids.jpg",
+    "keywords": [
+      "soup cups",
+      "take out cups",
+      "food containers"
+    ],
+    "url": "/products/items/office-supplies-soup-cups-with-lids-500-sets.html"
+  },
+  {
+    "type": "product",
+    "name": "White Paper Food Bags #3 (1,000 ct)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "White paper bags for take-out food and bakery items.",
+    "image": "white-paper-food-bags-3.jpg",
+    "keywords": [
+      "paper bags",
+      "food bags",
+      "take out bags"
+    ],
+    "url": "/products/items/office-supplies-white-paper-food-bags-3-1-000-ct.html"
+  },
+  {
+    "type": "product",
+    "name": "Microwaveable 2-Compartment Lunch Box, 650 mL (300/Case)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Clear microwaveable plastic meal containers with two compartments and lids.",
+    "image": "lunch-box-2-compartment-650ml.jpg",
+    "keywords": [
+      "lunch box",
+      "meal prep container",
+      "take out container",
+      "microwaveable"
+    ],
+    "url": "/products/items/office-supplies-microwaveable-2-compartment-lunch-box-650-ml-300-case.html"
+  },
+  {
+    "type": "product",
+    "name": "YC 8 in Biodegradable Clamshell, 2-Compartment (300/Case)",
+    "brand": "YC",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Biodegradable hinged take-out clamshells with two compartments.",
+    "image": "yc-biodegradable-clamshell-2-compartment.jpg",
+    "keywords": [
+      "clamshell",
+      "take out box",
+      "biodegradable container",
+      "to go box"
+    ],
+    "url": "/products/items/office-supplies-yc-8-in-biodegradable-clamshell-2-compartment-300-case.html"
+  },
+  {
+    "type": "product",
+    "name": "YC 8 in Biodegradable Clamshell, 3-Compartment (200/Case)",
+    "brand": "YC",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Biodegradable hinged take-out clamshells with three compartments.",
+    "image": "yc-biodegradable-clamshell-3-compartment.jpg",
+    "keywords": [
+      "clamshell",
+      "take out box",
+      "biodegradable container",
+      "to go box"
+    ],
+    "url": "/products/items/office-supplies-yc-8-in-biodegradable-clamshell-3-compartment-200-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Ice Bags (1,000 ct)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Clear plastic ice bags for retail and food service.",
+    "image": "ice-bags.jpg",
+    "keywords": [
+      "ice bags",
+      "plastic bags"
+    ],
+    "url": "/products/items/office-supplies-ice-bags-1-000-ct.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO Braided Data Cable, USB-C to Lightning, 2 m (TPS-CA48)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Braided USB-C to Lightning charging and data cable.",
+    "image": "topopso-data-cable-c-to-lightning-ca48.jpg",
+    "keywords": [
+      "topopso",
+      "lightning cable",
+      "usb c to lightning",
+      "iphone cable",
+      "charger cable"
+    ],
+    "url": "/products/items/office-supplies-topopso-braided-data-cable-usb-c-to-lightning-2-m-tps-ca48.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO Braided Data Cable, USB-C to USB-C, 2 m (TPS-CA47)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Braided USB-C to USB-C fast charging and data cable.",
+    "image": "topopso-data-cable-c-to-c-ca47.jpg",
+    "keywords": [
+      "topopso",
+      "usb c cable",
+      "type c cable",
+      "charger cable"
+    ],
+    "url": "/products/items/office-supplies-topopso-braided-data-cable-usb-c-to-usb-c-2-m-tps-ca47.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO 2-in-2 Fast Charge Cable (TPS-C10)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Two-in-two fast charging cable with interchangeable connectors.",
+    "image": "topopso-2in2-fast-charge-cable-c10.jpg",
+    "keywords": [
+      "topopso",
+      "2 in 2 cable",
+      "fast charge cable",
+      "charger cable"
+    ],
+    "url": "/products/items/office-supplies-topopso-2-in-2-fast-charge-cable-tps-c10.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO 2-in-2 Fast Charge Cable, USB + USB-C (TPS-14)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Fast charging cable with USB-A and USB-C inputs for Type-C and Lightning devices.",
+    "image": "topopso-2in2-fast-charge-cable-usb-c-14.jpg",
+    "keywords": [
+      "topopso",
+      "2 in 2 cable",
+      "fast charge cable",
+      "lightning",
+      "type c"
+    ],
+    "url": "/products/items/office-supplies-topopso-2-in-2-fast-charge-cable-usb-usb-c-tps-14.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO 3-in-1 Charging Cable, 200W (TPS-C15)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Three-in-one charging cable that powers multiple phone types from one USB port.",
+    "image": "topopso-3in1-charging-cable-c15.jpg",
+    "keywords": [
+      "topopso",
+      "3 in 1 cable",
+      "multi charger cable",
+      "charging cable"
+    ],
+    "url": "/products/items/office-supplies-topopso-3-in-1-charging-cable-200w-tps-c15.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO USB to Lightning Fast Cable (TPS-CA58)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "USB-A to Lightning fast charging and data cable.",
+    "image": "topopso-usb-to-lightning-cable-ca58.jpg",
+    "keywords": [
+      "topopso",
+      "lightning cable",
+      "usb to lightning",
+      "iphone cable"
+    ],
+    "url": "/products/items/office-supplies-topopso-usb-to-lightning-fast-cable-tps-ca58.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO USB to USB-C Fast Cable (TPS-CA57)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "USB-A to USB-C fast charging and data cable.",
+    "image": "topopso-usb-to-type-c-cable-ca57.jpg",
+    "keywords": [
+      "topopso",
+      "usb c cable",
+      "type c cable",
+      "android cable"
+    ],
+    "url": "/products/items/office-supplies-topopso-usb-to-usb-c-fast-cable-tps-ca57.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO Ultra Fast Cable + Bracket (TPS-HD51)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Ultra-fast charging cable bundled with a phone bracket.",
+    "image": "topopso-ultra-fast-cable-bracket-hd51.jpg",
+    "keywords": [
+      "topopso",
+      "fast cable",
+      "phone bracket",
+      "charging cable"
+    ],
+    "url": "/products/items/office-supplies-topopso-ultra-fast-cable-bracket-tps-hd51.html"
+  },
+  {
+    "type": "product",
+    "name": "45W PD Adapter with USB-C Cable",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "45W USB-C Power Delivery wall adapter with a USB-C cable.",
+    "image": "45w-pd-adapter-usb-c.jpg",
+    "keywords": [
+      "45w charger",
+      "pd adapter",
+      "usb c charger",
+      "wall charger"
+    ],
+    "url": "/products/items/office-supplies-45w-pd-adapter-with-usb-c-cable.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO 38W Car Charger, USB-A + USB-C (TPS-C342)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Dual-port car charger with USB-A and USB-C outputs.",
+    "image": "topopso-38w-car-charger-c342.jpg",
+    "keywords": [
+      "topopso",
+      "car charger",
+      "usb c car charger",
+      "38w"
+    ],
+    "url": "/products/items/office-supplies-topopso-38w-car-charger-usb-a-usb-c-tps-c342.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO Super Bass Headphones, USB-C (TPS-H08)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Wired in-ear headphones with a USB-C connector.",
+    "image": "topopso-super-bass-headphones-h08.jpg",
+    "keywords": [
+      "topopso",
+      "headphones",
+      "earphones",
+      "usb c headphones",
+      "wired earbuds"
+    ],
+    "url": "/products/items/office-supplies-topopso-super-bass-headphones-usb-c-tps-h08.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO Bass Music Headphones, Lightning (TPS-H09)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Wired in-ear headphones with a Lightning connector.",
+    "image": "topopso-bass-music-headphones-h09.jpg",
+    "keywords": [
+      "topopso",
+      "headphones",
+      "earphones",
+      "lightning headphones",
+      "iphone earphones"
+    ],
+    "url": "/products/items/office-supplies-topopso-bass-music-headphones-lightning-tps-h09.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO Wireless Earbuds (TPS-TWS07)",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "True wireless earbuds with a magnetic-cover charging case.",
+    "image": "topopso-wireless-earbuds-tws07.jpg",
+    "keywords": [
+      "topopso",
+      "wireless earbuds",
+      "bluetooth earbuds",
+      "tws"
+    ],
+    "url": "/products/items/office-supplies-topopso-wireless-earbuds-tps-tws07.html"
+  },
+  {
+    "type": "product",
+    "name": "TOPOPSO Vacuum Suction Magnetic Phone Bracket",
+    "brand": "TOPOPSO",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Magnetic phone mount with a vacuum suction base for dashboards and desks.",
+    "image": "topopso-vacuum-suction-magnetic-bracket.jpg",
+    "keywords": [
+      "topopso",
+      "phone mount",
+      "magnetic bracket",
+      "car phone holder"
+    ],
+    "url": "/products/items/office-supplies-topopso-vacuum-suction-magnetic-phone-bracket.html"
+  },
+  {
+    "type": "product",
+    "name": "Siphon King Self-Priming Utility Hand Pump",
+    "brand": "Siphon King",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "Self-priming hand pump for transferring oil, fuel, and fluids from drums and containers.",
+    "image": "siphon-king-hand-pump.jpg",
+    "keywords": [
+      "siphon pump",
+      "hand pump",
+      "transfer pump",
+      "drum pump"
+    ],
+    "url": "/products/items/site-equipment-siphon-king-self-priming-utility-hand-pump.html"
+  },
+  {
+    "type": "product",
+    "name": "3M General Purpose Cut-Off Wheel (32932CH)",
+    "brand": "3M",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "General-purpose cut-off disc for steel and stainless steel.",
+    "image": "3m-cut-off-wheel-32932ch.jpg",
+    "keywords": [
+      "3m",
+      "cut off wheel",
+      "cutting disc",
+      "grinder disc"
+    ],
+    "url": "/products/items/site-equipment-3m-general-purpose-cut-off-wheel-32932ch.html"
+  },
+  {
+    "type": "product",
+    "name": "Manual Pallet Jack, 4,000 lb Capacity (Narrow)",
+    "brand": "",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "Manual hydraulic pallet jack with narrow forks for warehouse and loading dock work.",
+    "image": "pallet-jack-4000lb.jpg",
+    "keywords": [
+      "pallet jack",
+      "pallet truck",
+      "hand jack",
+      "material handling"
+    ],
+    "url": "/products/items/site-equipment-manual-pallet-jack-4-000-lb-capacity-narrow.html"
+  },
+  {
+    "type": "product",
+    "name": "Heavy Duty Rubber Caster Wheel",
+    "brand": "",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "Heavy-duty swivel plate caster with rubber wheel for carts and equipment.",
+    "image": "heavy-duty-rubber-caster-wheel.jpg",
+    "keywords": [
+      "caster wheel",
+      "casters",
+      "swivel caster",
+      "cart wheel"
+    ],
+    "url": "/products/items/site-equipment-heavy-duty-rubber-caster-wheel.html"
+  },
+  {
+    "type": "product",
+    "name": "Shrink Wrap Film (4 Rolls/Case)",
+    "brand": "",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "Clear wrap film for securing pallets and bundling loads for storage and shipping.",
+    "image": "shrink-wrap-film.jpg",
+    "keywords": [
+      "shrink wrap",
+      "stretch wrap",
+      "pallet wrap",
+      "film"
+    ],
+    "url": "/products/items/site-equipment-shrink-wrap-film-4-rolls-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Solar Street Light",
+    "brand": "",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "All-in-one solar LED street light for parking lots, yards, and roadways.",
+    "image": "solar-street-light.jpg",
+    "keywords": [
+      "solar street light",
+      "solar light",
+      "led street light",
+      "outdoor lighting"
+    ],
+    "url": "/products/items/site-equipment-solar-street-light.html"
+  },
+  {
+    "type": "product",
+    "name": "Cotton Shop Rags, Assorted Colors (50 lb)",
+    "brand": "",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "Cotton wiping rags for shop, garage, and job-site cleanup.",
+    "image": "cotton-shop-rags.jpg",
+    "keywords": [
+      "rags",
+      "shop rags",
+      "wiping rags",
+      "cotton rags"
+    ],
+    "url": "/products/items/site-equipment-cotton-shop-rags-assorted-colors-50-lb.html"
+  },
+  {
+    "type": "product",
+    "name": "Henry Schein Finger Pulse Oximeter",
+    "brand": "Henry Schein",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Fingertip pulse oximeter for spot-checking SpO2 and pulse rate.",
+    "image": "henry-schein-finger-pulse-oximeter.jpg",
+    "keywords": [
+      "pulse oximeter",
+      "oximeter",
+      "spo2",
+      "henry schein"
+    ],
+    "url": "/products/items/medical-henry-schein-finger-pulse-oximeter.html"
+  },
+  {
+    "type": "product",
+    "name": "Fisherbrand P4 Qualitative Filter Paper",
+    "brand": "Fisherbrand",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Qualitative laboratory filter paper with medium-fine porosity and slow flow rate.",
+    "image": "fisherbrand-p4-filter-paper.jpg",
+    "keywords": [
+      "filter paper",
+      "fisherbrand",
+      "p4",
+      "lab supplies"
+    ],
+    "url": "/products/items/medical-fisherbrand-p4-qualitative-filter-paper.html"
+  },
+  {
+    "type": "product",
+    "name": "Fisherbrand Disposable Transfer Pipettes",
+    "brand": "Fisherbrand",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Disposable polyethylene transfer pipettes for laboratory liquid handling.",
+    "image": "fisherbrand-transfer-pipettes.jpg",
+    "keywords": [
+      "transfer pipette",
+      "pipettes",
+      "fisherbrand",
+      "lab supplies"
+    ],
+    "url": "/products/items/medical-fisherbrand-disposable-transfer-pipettes.html"
+  },
+  {
+    "type": "product",
+    "name": "KOVA Super Tubes",
+    "brand": "KOVA",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Plastic urinalysis tubes for the KOVA standardized urinalysis system.",
+    "image": "kova-super-tubes.jpg",
+    "keywords": [
+      "kova",
+      "super tubes",
+      "urinalysis tubes",
+      "lab tubes"
+    ],
+    "url": "/products/items/medical-kova-super-tubes.html"
+  },
+  {
+    "type": "product",
+    "name": "Epredia Super Slip Cover Slips, 24 x 50 mm",
+    "brand": "Epredia",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Glass cover slips for microscope slide preparation.",
+    "image": "epredia-super-slip-cover-slips.jpg",
+    "keywords": [
+      "cover slips",
+      "cover glass",
+      "epredia",
+      "microscope"
+    ],
+    "url": "/products/items/medical-epredia-super-slip-cover-slips-24-x-50-mm.html"
+  },
+  {
+    "type": "product",
+    "name": "Integra Miltex Stainless Steel Disposable Scalpels",
+    "brand": "Integra Miltex",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Sterile single-use stainless steel scalpels.",
+    "image": "integra-miltex-disposable-scalpels.jpg",
+    "keywords": [
+      "scalpel",
+      "disposable scalpel",
+      "miltex",
+      "integra"
+    ],
+    "url": "/products/items/medical-integra-miltex-stainless-steel-disposable-scalpels.html"
+  },
+  {
+    "type": "product",
+    "name": "Newmatic Medical MRI Headset Covers, Large (White)",
+    "brand": "Newmatic Medical",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Disposable sanitary covers for MRI headsets and earphones.",
+    "image": "newmatic-mri-headset-covers.jpg",
+    "keywords": [
+      "mri headset cover",
+      "headphone cover",
+      "sanitary cover",
+      "newmatic"
+    ],
+    "url": "/products/items/medical-newmatic-medical-mri-headset-covers-large-white.html"
+  },
+  {
+    "type": "product",
+    "name": "Heel Protector, Single Strap (M3040)",
+    "brand": "",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Cushioned heel protector to relieve pressure for bed-bound patients.",
+    "image": "heel-protector-single-strap-m3040.jpg",
+    "keywords": [
+      "heel protector",
+      "heel boot",
+      "pressure relief"
+    ],
+    "url": "/products/items/medical-heel-protector-single-strap-m3040.html"
+  },
+  {
+    "type": "product",
+    "name": "Tronex Powder-Free Nitrile Exam Gloves, Medium (9250-20)",
+    "brand": "Tronex",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Powder-free nitrile examination gloves.",
+    "image": "tronex-nitrile-exam-gloves-medium.jpg",
+    "keywords": [
+      "exam gloves",
+      "nitrile gloves",
+      "tronex",
+      "medical gloves"
+    ],
+    "url": "/products/items/medical-tronex-powder-free-nitrile-exam-gloves-medium-9250-20.html"
+  },
+  {
+    "type": "product",
+    "name": "Tronex Powder-Free Nitrile Exam Gloves, XL (9250-35)",
+    "brand": "Tronex",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Powder-free nitrile examination gloves.",
+    "image": "tronex-nitrile-exam-gloves-xl.jpg",
+    "keywords": [
+      "exam gloves",
+      "nitrile gloves",
+      "tronex",
+      "medical gloves"
+    ],
+    "url": "/products/items/medical-tronex-powder-free-nitrile-exam-gloves-xl-9250-35.html"
+  },
+  {
+    "type": "product",
+    "name": "Criterion Disposable Fog-Free Face Shields (101-2254)",
+    "brand": "Criterion",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Full-size disposable face shields with anti-fog coating.",
+    "image": "criterion-fog-free-face-shields.jpg",
+    "keywords": [
+      "face shield",
+      "disposable face shield",
+      "criterion",
+      "splash protection"
+    ],
+    "url": "/products/items/medical-criterion-disposable-fog-free-face-shields-101-2254.html"
+  },
+  {
+    "type": "product",
+    "name": "BD Sharps Collector, Yellow (19 gal)",
+    "brand": "BD",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Large-capacity sharps container for safe disposal of needles and sharps.",
+    "image": "bd-sharps-collector-19gal.jpg",
+    "keywords": [
+      "sharps container",
+      "sharps collector",
+      "bd",
+      "biohazard"
+    ],
+    "url": "/products/items/medical-bd-sharps-collector-yellow-19-gal.html"
+  },
+  {
+    "type": "product",
+    "name": "Masimo LNCS Adtx SpO2 Sensor (1859)",
+    "brand": "Masimo",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Single-patient-use adult SpO2 sensor for Masimo LNCS pulse oximetry.",
+    "image": "masimo-1859-lncs-adtx-spo2-sensor.jpg",
+    "keywords": [
+      "masimo",
+      "spo2 sensor",
+      "pulse oximetry sensor",
+      "lncs"
+    ],
+    "url": "/products/items/medical-masimo-lncs-adtx-spo2-sensor-1859.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Delvac Super 15W-40 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Heavy-duty diesel engine oil for commercial trucks and off-road equipment.",
+    "image": "mobil-delvac-super-15w-40-drum.jpg",
+    "keywords": [
+      "mobil delvac super",
+      "15w40",
+      "diesel engine oil",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-delvac-super-15w-40-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Shell Spirax S2 80W-90 (Drum)",
+    "brand": "Shell",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Gear oil for axles and manual transmissions in heavy-duty and automotive service.",
+    "image": "shell-spirax-s2-80w-90-drum.jpg",
+    "keywords": [
+      "shell spirax",
+      "s2",
+      "80w90",
+      "gear oil",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-shell-spirax-s2-80w-90-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Shell Tellus S2 MX 68 Hydraulic Oil (Drum)",
+    "brand": "Shell",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Anti-wear hydraulic oil for industrial and mobile hydraulic systems.",
+    "image": "shell-tellus-s2-mx-68-drum.jpg",
+    "keywords": [
+      "shell tellus",
+      "s2 mx 68",
+      "hydraulic oil",
+      "iso 68",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-shell-tellus-s2-mx-68-hydraulic-oil-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil 1 Full Synthetic 5W-20",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Full synthetic motor oil for passenger cars and light trucks.",
+    "image": "mobil-1-full-synthetic-5w-20.jpg",
+    "keywords": [
+      "mobil 1",
+      "5w20",
+      "full synthetic",
+      "motor oil"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-1-full-synthetic-5w-20.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Super 5000 5W-20",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Conventional motor oil engineered for 5,000 miles of protection.",
+    "image": "mobil-super-5000-5w-20.jpg",
+    "keywords": [
+      "mobil super 5000",
+      "5w20",
+      "motor oil",
+      "engine oil"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-super-5000-5w-20.html"
+  },
+  {
+    "type": "product",
+    "name": "Johnsen's Power Steering Fluid",
+    "brand": "Johnsen's",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Power steering fluid for passenger car and light truck steering systems.",
+    "image": "johnsens-power-steering-fluid.jpg",
+    "keywords": [
+      "johnsen's",
+      "power steering fluid",
+      "steering fluid"
+    ],
+    "url": "/products/items/lubricants-coolants-johnsen-s-power-steering-fluid.html"
+  },
+  {
+    "type": "product",
+    "name": "Cottonelle Toilet Tissue (Case)",
+    "brand": "Cottonelle",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Soft, premium bath tissue for restrooms and guest areas.",
+    "image": "cottonelle-toilet-tissue-case.jpg",
+    "keywords": [
+      "cottonelle",
+      "toilet tissue",
+      "toilet paper",
+      "bath tissue",
+      "kimberly-clark"
+    ],
+    "url": "/products/items/janitorial-cottonelle-toilet-tissue-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Trash Liners, 40 x 48",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Large can liners for 40-45 gallon waste receptacles.",
+    "image": "trash-liners-40x48.jpg",
+    "keywords": [
+      "trash liners",
+      "trash bags",
+      "can liners",
+      "40x48"
+    ],
+    "url": "/products/items/janitorial-trash-liners-40-x-48.html"
+  },
+  {
+    "type": "product",
+    "name": "Paper Cups, 12 oz",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "White paper cups for hot and cold drinks.",
+    "image": "paper-cups-12oz.jpg",
+    "keywords": [
+      "paper cups",
+      "coffee cups",
+      "drink cups",
+      "12 oz"
+    ],
+    "url": "/products/items/office-supplies-paper-cups-12-oz.html"
+  },
+  {
+    "type": "product",
+    "name": "Paper Cups, 20 oz",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Large white paper cups for hot and cold drinks.",
+    "image": "paper-cups-20oz.jpg",
+    "keywords": [
+      "paper cups",
+      "drink cups",
+      "20 oz"
+    ],
+    "url": "/products/items/office-supplies-paper-cups-20-oz.html"
+  },
+  {
+    "type": "product",
+    "name": "YC Avocado Essence Make-Up Remover Wipes",
+    "brand": "YC",
+    "category": "hotel-supplies",
+    "categoryName": "Hotel Supplies",
+    "description": "Gentle plant-extract make-up remover wipes in a resealable travel pack.",
+    "image": "yc-avocado-essence-makeup-remover-wipes.jpg",
+    "keywords": [
+      "make-up remover wipes",
+      "facial wipes",
+      "wet wipes",
+      "avocado"
+    ],
+    "url": "/products/items/hotel-supplies-yc-avocado-essence-make-up-remover-wipes.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil Super 1000 10W-30 (Drum)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Engine oil for gasoline and light-duty diesel engines in fleet service.",
+    "image": "mobil-super-1000-10w-30-drum.jpg",
+    "keywords": [
+      "mobil super 1000",
+      "10w30",
+      "engine oil",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-super-1000-10w-30-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Mobil SHC 630 Synthetic Bearing & Gear Oil, ISO VG 220 (20 L Pail)",
+    "brand": "Mobil",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Synthetic bearing and gear oil for industrial gearboxes and bearings in severe service.",
+    "image": "mobil-shc-630-gear-oil-pail.jpg",
+    "keywords": [
+      "mobil shc 630",
+      "synthetic gear oil",
+      "bearing oil",
+      "iso 220"
+    ],
+    "url": "/products/items/lubricants-coolants-mobil-shc-630-synthetic-bearing-and-gear-oil-iso-vg-220-20-l-pail.html"
+  },
+  {
+    "type": "product",
+    "name": "GreaseCo Heavy Duty Lithium Complex Grease (35 lb Pail)",
+    "brand": "GreaseCo",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Heavy-duty lithium complex grease for high-temperature, extreme-pressure, and wet conditions.",
+    "image": "greaseco-lithium-complex-grease-35lb-pail.jpg",
+    "keywords": [
+      "greaseco",
+      "lithium complex grease",
+      "grease pail",
+      "heavy duty grease"
+    ],
+    "url": "/products/items/lubricants-coolants-greaseco-heavy-duty-lithium-complex-grease-35-lb-pail.html"
+  },
+  {
+    "type": "product",
+    "name": "All Temp Green Power 50/50 Antifreeze/Coolant (Drum)",
+    "brand": "Green Power",
+    "category": "lubricants-coolants",
+    "categoryName": "Lubricants & Coolants",
+    "description": "Prediluted 50/50 green antifreeze/coolant for fleets, generators, and heavy equipment.",
+    "image": "green-power-all-temp-coolant-drum.jpg",
+    "keywords": [
+      "green coolant",
+      "antifreeze",
+      "50/50 coolant",
+      "green power",
+      "drum"
+    ],
+    "url": "/products/items/lubricants-coolants-all-temp-green-power-50-50-antifreeze-coolant-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "3M 1110 Corded Foam Earplugs",
+    "brand": "3M",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Corded disposable foam earplugs for hearing protection in noisy work areas.",
+    "image": "3m-1110-corded-earplugs.jpg",
+    "keywords": [
+      "3m 1110",
+      "corded earplugs",
+      "ear plugs",
+      "hearing protection"
+    ],
+    "url": "/products/items/safety-3m-1110-corded-foam-earplugs.html"
+  },
+  {
+    "type": "product",
+    "name": "Hi-Vis Safety Vest, Yellow, 4 Pockets (Model 840-CB)",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Reflective high-visibility vest with contrast trim, zipper front, and four pockets.",
+    "image": "safety-vest-yellow-4-pocket-840cb.jpg",
+    "keywords": [
+      "safety vest",
+      "hi-vis vest",
+      "yellow vest",
+      "reflective vest",
+      "840-cb"
+    ],
+    "url": "/products/items/safety-hi-vis-safety-vest-yellow-4-pockets-model-840-cb.html"
+  },
+  {
+    "type": "product",
+    "name": "Safety Glasses, Clear",
+    "brand": "",
+    "category": "safety",
+    "categoryName": "Safety & PPE",
+    "description": "Clear wraparound safety glasses for impact protection on the job.",
+    "image": "safety-glasses-clear.svg",
+    "keywords": [
+      "safety glasses",
+      "safety eyewear",
+      "protective glasses",
+      "clear lens"
+    ],
+    "url": "/products/items/safety-safety-glasses-clear.html"
+  },
+  {
+    "type": "product",
+    "name": "Bio Tuff Multi-Purpose Degreaser Cleaner (55 gal Drum)",
+    "brand": "Bio Tuff",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Heavy-duty multi-purpose degreaser for shops, equipment, and floors, in bulk drum quantity.",
+    "image": "bio-tuff-degreaser-cleaner-drum.jpg",
+    "keywords": [
+      "bio tuff",
+      "degreaser",
+      "cleaner",
+      "bulk degreaser",
+      "drum"
+    ],
+    "url": "/products/items/janitorial-bio-tuff-multi-purpose-degreaser-cleaner-55-gal-drum.html"
+  },
+  {
+    "type": "product",
+    "name": "Jumbo Roll Paper Towel Dispenser",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Wall-mounted dispenser for jumbo roll paper towels in restrooms and break rooms.",
+    "image": "jumbo-roll-paper-towel-dispenser.svg",
+    "keywords": [
+      "paper towel dispenser",
+      "roll towel dispenser",
+      "jumbo roll dispenser"
+    ],
+    "url": "/products/items/janitorial-jumbo-roll-paper-towel-dispenser.html"
+  },
+  {
+    "type": "product",
+    "name": "Multifold Paper Towel Dispenser",
+    "brand": "",
+    "category": "janitorial",
+    "categoryName": "Janitorial & Cleaning",
+    "description": "Wall-mounted dispenser for multifold paper towels.",
+    "image": "multifold-paper-towel-dispenser.svg",
+    "keywords": [
+      "multifold dispenser",
+      "paper towel dispenser",
+      "towel dispenser"
+    ],
+    "url": "/products/items/janitorial-multifold-paper-towel-dispenser.html"
+  },
+  {
+    "type": "product",
+    "name": "Double A Copy Paper, Legal Size (10 Reams/Case)",
+    "brand": "Double A",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Legal-size multipurpose copy paper for printers and copiers.",
+    "image": "double-a-copy-paper.jpg",
+    "keywords": [
+      "double a",
+      "copy paper",
+      "legal size paper",
+      "printer paper"
+    ],
+    "url": "/products/items/office-supplies-double-a-copy-paper-legal-size-10-reams-case.html"
+  },
+  {
+    "type": "product",
+    "name": "Cone Cups, 4 oz (1,000 pcs)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Paper cone cups for water coolers and drinking stations.",
+    "image": "cone-cups-4oz.jpg",
+    "keywords": [
+      "cone cups",
+      "water cooler cups",
+      "paper cups",
+      "4 oz"
+    ],
+    "url": "/products/items/office-supplies-cone-cups-4-oz-1-000-pcs.html"
+  },
+  {
+    "type": "product",
+    "name": "Heavy Duty Plastic Spoons (1,000 ct)",
+    "brand": "",
+    "category": "office-supplies",
+    "categoryName": "Office Supplies",
+    "description": "Heavy-duty disposable plastic spoons for breakrooms and take-out.",
+    "image": "heavy-duty-plastic-spoons.jpg",
+    "keywords": [
+      "plastic spoons",
+      "disposable cutlery",
+      "utensils"
+    ],
+    "url": "/products/items/office-supplies-heavy-duty-plastic-spoons-1-000-ct.html"
+  },
+  {
+    "type": "product",
+    "name": "Specimen Container, 4 oz, Sterile (Individually Wrapped)",
+    "brand": "",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Sterile, individually wrapped 4 oz specimen containers with screw caps.",
+    "image": "specimen-container-4oz-sterile.jpg",
+    "keywords": [
+      "specimen container",
+      "specimen cup",
+      "urine cup",
+      "sterile"
+    ],
+    "url": "/products/items/medical-specimen-container-4-oz-sterile-individually-wrapped.html"
+  },
+  {
+    "type": "product",
+    "name": "Specimen Container, 4 oz, Non-Sterile",
+    "brand": "",
+    "category": "medical",
+    "categoryName": "Medical Supplies & Parts",
+    "description": "Non-sterile 4 oz specimen containers with screw caps and write-on labels.",
+    "image": "specimen-container-4oz-non-sterile.jpg",
+    "keywords": [
+      "specimen container",
+      "specimen cup",
+      "urine cup"
+    ],
+    "url": "/products/items/medical-specimen-container-4-oz-non-sterile.html"
+  },
+  {
+    "type": "product",
+    "name": "Toyota 3-Ton Forklift (New)",
+    "brand": "Toyota",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "New 3-ton counterbalance forklift for warehouse and yard material handling.",
+    "image": "toyota-3-ton-forklift.jpg",
+    "keywords": [
+      "forklift",
+      "toyota forklift",
+      "3 ton forklift",
+      "material handling"
+    ],
+    "url": "/products/items/site-equipment-toyota-3-ton-forklift-new.html"
+  },
+  {
+    "type": "product",
+    "name": "YC Heavy-Duty Trimmer Line, 3.0 mm x 1 lb",
+    "brand": "YC",
+    "category": "site-equipment",
+    "categoryName": "Site Equipment",
+    "description": "Heavy-duty square trimmer line for string trimmers and brush cutters.",
+    "image": "yc-heavy-duty-trimmer-line-3mm.svg",
+    "keywords": [
+      "trimmer line",
+      "weed eater line",
+      "string trimmer line",
+      "yc"
+    ],
+    "url": "/products/items/site-equipment-yc-heavy-duty-trimmer-line-3-0-mm-x-1-lb.html"
   }
 ]
