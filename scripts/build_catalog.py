@@ -72,14 +72,49 @@ def slugify(text):
     return text.strip("-")
 
 
+REQUIRED_COLUMNS = {"name", "category"}
+
+
+def _fetch_sheet_csv(url, label):
+    """Return the sheet's CSV text, or None (with the reason logged) if the
+    link didn't give us usable CSV - e.g. a web-page link instead of the
+    "Publish to web -> CSV" link, a network error, or an empty sheet."""
+    try:
+        with urllib.request.urlopen(url, timeout=30) as resp:
+            raw = resp.read().decode("utf-8-sig")
+    except Exception as exc:  # network / HTTP errors
+        print(f"  !! could not download {label}: {exc}")
+        return None
+    if raw.lstrip()[:1] == "<":
+        print(f"  !! {label} link returned a web page, not CSV. In Google Sheets use "
+              "File -> Share -> Publish to web -> (the tab) -> Comma-separated values (.csv), "
+              "and paste that link (it ends in output=csv).")
+        return None
+    header = next(csv.reader(io.StringIO(raw)), [])
+    if not REQUIRED_COLUMNS <= {h.strip() for h in header}:
+        print(f"  !! {label} is missing the required columns {sorted(REQUIRED_COLUMNS)} "
+              f"(found: {header[:9]})")
+        return None
+    if not any(line.strip() for line in raw.splitlines()[1:]):
+        print(f"  !! {label} has a header but no rows")
+        return None
+    return raw
+
+
 def read_csv_rows(local_path, url_env_var):
     csv_url = os.environ.get(url_env_var)
+    raw = None
     if csv_url:
         print(f"Fetching {local_path.stem} from {url_env_var}")
-        with urllib.request.urlopen(csv_url) as resp:
-            raw = resp.read().decode("utf-8-sig")
+        raw = _fetch_sheet_csv(csv_url, url_env_var)
+        if raw is None:
+            # Never publish an empty catalog because of a bad link: fall back to
+            # the copy in the repo and say so loudly in the deploy log.
+            print(f"  !! FALLING BACK to local {local_path.relative_to(ROOT)} - fix {url_env_var} "
+                  "in Netlify so edits in the Google Sheet show up.")
     else:
         print(f"No {url_env_var} set - using local {local_path.relative_to(ROOT)}")
+    if raw is None:
         raw = local_path.read_text(encoding="utf-8-sig")
     reader = csv.DictReader(io.StringIO(raw))
     rows = []
