@@ -290,7 +290,7 @@ def render_subcategory_page(sc, products, template):
 
     page = template
     replacements = {
-        "%%PAGE_TITLE%%": f"{html.escape(sc['name'])} | Pacific Supply Resources",
+        "%%PAGE_TITLE%%": f"{html.escape(sc['name'])} | Pacific Supply Resources (Yanco Corporation)",
         "%%META_DESCRIPTION%%": html.escape(sc["description"] or sc["name"]),
         "%%CATEGORY_NAME%%": html.escape(sc["categoryName"]),
         "%%CATEGORY_URL%%": sc["categoryUrl"],
@@ -340,7 +340,7 @@ def render_product_page(p, template):
 
     page = template
     replacements = {
-        "%%PAGE_TITLE%%": f"{html.escape(p['name'])} | Pacific Supply Resources",
+        "%%PAGE_TITLE%%": f"{html.escape(p['name'])} | Pacific Supply Resources (Yanco Corporation)",
         "%%META_DESCRIPTION%%": html.escape(p["description"] or p["name"]),
         "%%CATEGORY_NAME%%": html.escape(p["categoryName"]),
         "%%CATEGORY_URL%%": p["categoryUrl"],

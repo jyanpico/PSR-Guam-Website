@@ -386,6 +386,13 @@ strong {
 .footer-psr p,
 .footer-psr li {
   color: #dce8f5 !important;
+  font-size: 1.2rem;
+}
+
+/* Footer small print was 0.75rem (Bulma is-size-7) - too small to read
+   comfortably; keep it a step below the main line, not tiny. */
+.footer-psr .is-size-7 {
+  font-size: 1.1rem !important;
 }
 
 .footer-psr strong {
@@ -409,7 +416,14 @@ strong {
 }
 
 .navbar .brand-logo-psr {
-  max-height: 92px !important;
+  /* wide Yanco / PSR wordmark: shorter than the old square badge */
+  max-height: 78px !important;
+}
+
+@media (max-width: 1023px) {
+  .navbar .brand-logo-psr {
+    max-height: 58px !important;
+  }
 }
 
 .navbar .brand-lockup {
@@ -423,7 +437,8 @@ strong {
 }
 
 .brand-footer-logos .brand-logo-psr {
-  max-height: 52px;
+  max-height: 84px;
+  border-radius: 6px;
 }
 
 /* ── Brand partners banner ──────────────────────────────── */
